@@ -1,26 +1,105 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --background: #fff9fc;
+  --foreground: #2a2a2a;
+  --font-space: 'Space Grotesk', sans-serif;
+  --font-inter: 'Inter', sans-serif;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-inter);
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(255, 214, 231, 0.1);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(199, 177, 238, 0.4);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(199, 177, 238, 0.7);
+}
+
+/* Glassmorphism Utilities */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 8px 32px 0 rgba(247, 194, 223, 0.15);
+}
+
+.glass-panel-dark {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 8px 32px 0 rgba(199, 177, 238, 0.1);
+}
+
+.glass-nav {
+  background: rgba(255, 249, 252, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(255, 214, 231, 0.25);
+}
+
+/* Gradient Borders */
+.gradient-border {
+  position: relative;
+  border-radius: 1.5rem;
+  background: linear-gradient(135deg, #ffd6e7, #e7d2fb);
+  padding: 1px;
+}
+
+.gradient-border-content {
+  background: #fff9fc;
+  border-radius: calc(1.5rem - 1px);
+  height: 100%;
+}
+
+/* Custom Selection */
+::selection {
+  background: #ffd6e7;
+  color: #2a2a2a;
+}
+
+/* Hide scrollbar for timelines */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+/* Text stroke for decorative typography */
+.text-outline {
+  -webkit-text-stroke: 1px rgba(42, 42, 42, 0.15);
+  color: transparent;
+}
+
+/* Background Flow Line Animation */
+@keyframes flow {
+  to {
+    stroke-dashoffset: -200;
+  }
+}
+.animate-flow-line {
+  animation: flow 30s linear infinite;
 }

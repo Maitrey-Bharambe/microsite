@@ -1,0 +1,144 @@
+{
+  "about": {
+    "title": "Technical & Business Writing",
+    "subtitle": "Connecting engineering minds to corporate excellence through the power of structured, persuasive communication.",
+    "definition": {
+      "heading": "What is Technical & Business Writing?",
+      "content": "Technical and Business Writing is the art of conveying complex technical information in a clear, concise, and structured manner to diverse audiences. It bridges the gap between engineering jargon and executive decision-making."
+    },
+    "whyEngineersNeedIt": {
+      "heading": "Why Engineers Need It?",
+      "points": [
+        {
+          "title": "Decentralized Complexity",
+          "description": "Modern engineering is highly distributed. Engineers must document architectures so that other global teams can build and debug without friction."
+        },
+        {
+          "title": "Securing Capital & Trust",
+          "description": "Firms don't fund code; they fund proposals. Writing persuasive technical proposals is critical to winning client tenders and securing budgets."
+        },
+        {
+          "title": "Eliminating Ambiguity",
+          "description": "A misplaced word in a requirements spec can cost thousands of dollars in refactoring. Precision writing mitigates risks of operational failures."
+        }
+      ]
+    },
+    "industryUsage": {
+      "heading": "How Industries Apply It",
+      "points": [
+        {
+          "area": "Professional Communication",
+          "detail": "Inter-departmental emails, technical support memos, and client updates that maintain institutional credibility."
+        },
+        {
+          "area": "Reports & Documentation",
+          "detail": "Feasibility studies, test reports, and API documentation standardizing software system architectures."
+        },
+        {
+          "area": "Proposal Writing",
+          "detail": "Bids for government grants, commercial RFPs, and research sponsorships defining project costs and milestones."
+        },
+        {
+          "area": "Technical Reviews",
+          "detail": "Analyzing existing products, technologies, or literature to make recommendations for future designs."
+        },
+        {
+          "area": "Meeting Documentation",
+          "detail": "Formal Agendas, Minutes of the Meeting (MoM), and Action Taken Reports (ATR) ensuring accountability."
+        },
+        {
+          "area": "Higher Studies",
+          "detail": "Drafting Statements of Purpose (SoP), Letters of Recommendation, and research abstracts for global admissions."
+        }
+      ]
+    }
+  },
+  "modules": [
+    {
+      "number": 1,
+      "title": "Business Communication",
+      "focus": "Block layout letters, Inquiry/Complaint structures, Communication Loop and Barriers.",
+      "description": "Master the fundamentals of corporate correspondences. Students learn the psychological dynamics of business interaction, formal block layout structures, and strategies to overcome communication blocks in global technical environments."
+    },
+    {
+      "number": 2,
+      "title": "Reports",
+      "focus": "Feasibility reports, project synopsis, structural layouts, and data integration.",
+      "description": "Deconstruct the anatomy of standard engineering reports. Covers drafting transmittal letters, organizing executive summaries, embedding visual charts, and formulating actionable analytical findings."
+    },
+    {
+      "number": 3,
+      "title": "Technical Writing",
+      "focus": "Technical descriptions, user guides, literature reviews, and readability standards.",
+      "description": "Learn to write technical definitions, operational guides, and architectural descriptions. Emphasizes writing for non-technical stakeholders, maintaining active voice, and achieving high readability scores."
+    },
+    {
+      "number": 4,
+      "title": "Proposal Writing",
+      "focus": "Responding to RFPs, cost estimations, project schedules, and feasibility analysis.",
+      "description": "Navigate the competitive bidding process. Focuses on dissecting Requests for Proposal (RFPs), establishing clear project deliverables, drafting Work Breakdown Structures, and formatting budget requests."
+    },
+    {
+      "number": 5,
+      "title": "Meetings",
+      "focus": "Agenda creation, Minutes of the Meeting (MoM), Action Taken Reports (ATR), and board strategies.",
+      "description": "Understand corporate governance. Teaches how to formulate structured meeting agendas, record accurate discussions, assign accountability via Action Taken Reports, and master professional meeting etiquettes."
+    },
+    {
+      "number": 6,
+      "title": "Higher Studies",
+      "focus": "Statement of Purpose (SoP) writing, academic resumes, research abstracts, and application processes.",
+      "description": "Prepare for global academia. Detailed guides on crafting personal statements of purpose, highlighting research milestones, structural patterns of CVs, and conveying academic credentials to international review boards."
+    }
+  ],
+  "resources": [
+    {
+      "id": 1,
+      "title": "Technical Communication",
+      "category": "Textbooks",
+      "author": "Raman & Sharma",
+      "description": "The definitive textbook covering technical writing basics, formal report layouts, and grammatical precision for engineering students.",
+      "link": "#",
+      "color": "from-rose-200 to-pink-300"
+    },
+    {
+      "id": 2,
+      "title": "Handbook of Technical Writing",
+      "category": "Reference Books",
+      "author": "Gerald J. Alred et al.",
+      "description": "An alphabetical guide providing comprehensive coverage of technical terms, grammar, report formats, and professional styling guidelines.",
+      "link": "#",
+      "color": "from-purple-200 to-indigo-300"
+    },
+    {
+      "id": 3,
+      "title": "Writing for Science and Engineering",
+      "category": "Research Papers",
+      "author": "Heather Silyn-Roberts",
+      "description": "Focuses on the structure and vocabulary needed to write research papers, theses, proposals, and conference presentations.",
+      "link": "#",
+      "color": "from-blue-200 to-cyan-300"
+    },
+    {
+      "id": 4,
+      "title": "MIT Online Writing Resources",
+      "category": "External Links",
+      "author": "MIT Comparative Media Studies",
+      "description": "Open-access interactive portal featuring modules on technical definitions, proposal architectures, and citations formatting.",
+      "link": "https://cmsw.mit.edu/writing-and-communication-center/",
+      "color": "from-teal-200 to-emerald-300"
+    }
+  ],
+  "faculty": {
+    "name": "Arti koduri",
+    "role": "Associate Professor & Lead of Communication Studies",
+    "department": "Department of Humanities & Applied Sciences",
+    "institution": "Vidyalankar Institute of Technology",
+    "intro": "Dr. Arti Koduri is a dedicated educator with a passion for English literature and modern communication studies. She has extensive experience in mentoring students across various technical and professional disciplines, focusing on developing critical thinking, writing proficiency, and effective communication skills. Her approach combines literary analysis with practical application to help students excel in both academic and professional environments.",
+    "officeHours": "Monday, Wednesday & Friday: 2:00 PM - 4:00 PM",
+    "officeLocation": "M-304, HAS Department, VIT Campus",
+    "email": "aarti.koduri@vit.edu.in",
+    "linkedin": "https://linkedin.com/in/aarti-koduri-vit",
+    "image": "/faculty_placeholder.webp"
+  }
+}
